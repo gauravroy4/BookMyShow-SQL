@@ -158,5 +158,3 @@ WHERE
 ORDER BY 
     sh.show_time ASC;
 ```
-
-This query displays all tables in the current database.
